@@ -210,3 +210,10 @@ Bu çalışma, bilginin ve hikmetin insanlığın ortak mirası olduğu bilinciy
   url    = {https://github.com/bahattinyunus/kulliyat-i-umran}
 }
 ```
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
