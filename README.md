@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# Külliyât-ı Umran: İslam Merkezli Bütüncül Dünya Tarihi Külliyatı
 
 > *"Biz sana bu Kitab'ı, her şeyi açıklayan, Müslümanlar için bir hidayet, bir rahmet ve bir müjde olarak indirdik."*
